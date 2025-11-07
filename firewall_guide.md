@@ -175,13 +175,12 @@ sudo ufw reset
 
 To verify how your host appears from an attacker or scanner (Kali), use `nmap` from the scanner.
 
-BEFORE
+## BEFORE
+![before](screenshot/image1.png)
 
-screenshot/image1.png
+## AFTER
 
-AFTER
-
-screenshot/image2.png
+![after](screenshot/image2.png)
 
 ### Expected results
 
